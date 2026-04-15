@@ -1,0 +1,5 @@
+outs:
+- md5: 08bde15d9f17663c4d3b4ff5bb50e148
+  size: 20567
+  hash: md5
+  path: zombies.csv
